@@ -1,0 +1,9 @@
+Structure,InputType,N,InsertTime(us),AvgLookup(ns)
+Unsorted Vector,,5000,171,19432
+Sorted Vector,,5000,2854,102
+Unsorted Linked List,,5000,443,23659
+Sorted Linked List,,5000,29594,12360
+Unsorted Vector,,50000,1642,175761
+Sorted Vector,,50000,64267,121
+Unsorted Linked List,,50000,3759,389013
+Sorted Linked List,,50000,7256587,354403
